@@ -1,0 +1,137 @@
+/* Нейросеть: просила объяснить код. Не подключались шрифты из Figma, нейросеть подсказала импортировать Gogle шрифты. Далее, узнала как добавить градиент тексту, узнала как настроить ссылки. */
+/* Шрифты */
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+
+/* Переменные */
+:root {
+    --color-main: #FFFFFF;
+    --color-background: #060618;
+    --color-footer: #0E0E26;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-background);
+    color: var(--color-main);
+}
+
+
+/* Типографика */
+h1 {
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 110%;
+    color: var(--color-main);
+}
+
+h2 {
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 110%;
+    color: var(--color-main);
+}
+
+.body-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.65);
+    max-width: 516px;
+    margin-top: 20px;
+}
+
+
+/* Градиенты */
+.gradient-text {
+    background: linear-gradient(90deg, #3D7BFF, #FF86D0);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.tag-gradient {
+    display: inline-block;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 17px;
+    letter-spacing: 0.14em;
+    background: linear-gradient(90deg, #3D7BFF 0%, #FF86D0 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+
+/* Ссылки */
+/* Меню, Подробнее → и тд. */
+a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* Ссылки Записаться и Задать вопрос */
+.accent-link {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 150%;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-bottom: 2px solid #3D7BFF;
+    padding-bottom: 2px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.accent-link:hover {
+    color: #FF86D0;
+    border-color: #FF86D0;
+    text-decoration: none;
+}
+
+/* Подвал */
+
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: var(--color-footer);
+    padding: 40px 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 150%;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+footer p {
+    margin: 0 0 10px 0;
+}
+
+footer strong {
+    color: var(--color-main);
+    font-weight: 600;
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.65);
+    text-decoration: none;
+    border-bottom: none;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+footer a:hover {
+    color: var(--color-main);
+    text-decoration: underline;
+}
